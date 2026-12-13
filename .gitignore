@@ -2,3 +2,9 @@
 Thumbs.db
 .env
 .env.*
+
+# Iconos y tarjeta generados durante el build
+/site/favicon-32.png
+/site/favicon.ico
+/site/apple-touch-icon.png
+/site/assets/og-hangar.jpg

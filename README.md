@@ -26,3 +26,11 @@ Abrir http://localhost:8080 y verificar `curl -f http://localhost:8080/healthz`.
 `site/index.html` contiene la página y sus estilos originales; `site/assets/` contiene las fotografías originales. Las fuentes de Google y los enlaces a redes sociales son externos. No se necesita compilación de frontend.
 
 Documentación: https://coolify.io/docs/applications/builds/dockerfile
+
+## Vista previa de redes y favicon
+
+El build genera la imagen de compartir de 1200 × 630, favicon ICO, PNG 32 × 32 y Apple Touch Icon 180 × 180 desde `build-assets.sh`, `site/favicon.svg` y la foto original `site/assets/hero.jpg`. El contenedor final no requiere ImageMagick.
+
+Nginx usa SSI para entregar `og:url`, `og:image`, `twitter:image` y canonical como URLs absolutas del host solicitado. El proxy de Coolify debe conservar el encabezado Host y enviar X-Forwarded-Proto; no se requieren variables de entorno ni un dominio fijo. No abrir el HTML directamente para probar estos metadatos: debe servirse a través de Nginx.
+
+Tras desplegar, comprobar con `curl -fsS https://TU-DOMINIO/ | grep -E 'og:|twitter:|canonical'` y abrir `https://TU-DOMINIO/assets/og-hangar.jpg`. Si Facebook mantiene una vista anterior, volver a rastrear en https://developers.facebook.com/tools/debug/.
