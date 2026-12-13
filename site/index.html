@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="Hangar Chapa y Pintura — chapa y pintura completa, retoques en general y trabajos en autos y motos en Rivera, Uruguay. Pedí presupuesto por WhatsApp enviando fotos del daño.">
+<link rel="icon" href="data:,">
+<title>Hangar Estética Automotriz — Chapa y Pintura en Rivera</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0b0d0f; --panel:#14181c; --panel2:#1a2026; --line:#2a323b;
+  --ink:#f2f4f6; --muted:#a7b0ba; --accent:#ff6a00; --accent2:#ffb020;
+  --wa:#25d366; --radius:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Archivo,system-ui,sans-serif;line-height:1.55;
+  padding-bottom:calc(84px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:Oswald,Archivo,sans-serif;text-transform:uppercase;letter-spacing:.02em;line-height:1.05;margin:0}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+section{padding:72px 0}
+.eyebrow{color:var(--accent2);font-weight:700;letter-spacing:.18em;text-transform:uppercase;font-size:.78rem;margin:0 0 14px}
+h2{font-size:clamp(2rem,5vw,3.2rem);margin-bottom:16px}
+.lead{color:var(--muted);max-width:62ch;font-size:1.05rem;margin:0 0 36px}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:20;background:rgba(11,13,15,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.brand{font-family:Oswald,sans-serif;font-weight:700;font-size:1.35rem;letter-spacing:.06em;text-transform:uppercase;text-decoration:none}
+.brand span{color:var(--accent)}
+.brand small{display:block;font-family:Archivo,sans-serif;font-size:.62rem;letter-spacing:.28em;color:var(--muted);font-weight:600}
+.nav-links{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.nav-links a{text-decoration:none;color:var(--muted);font-weight:600;font-size:.92rem;padding:10px 12px;border-radius:10px;min-height:40px;display:inline-flex;align-items:center}
+.nav-links a:hover{color:var(--ink);background:var(--panel2)}
+@media(max-width:640px){.nav-links a:not(.nav-cta){display:none}}
+.nav-cta{background:var(--accent);color:#14100c !important}
+
+/* hero */
+.hero{position:relative;padding:0;overflow:hidden}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,13,15,.94) 8%,rgba(11,13,15,.62) 55%,rgba(11,13,15,.25)),linear-gradient(0deg,var(--bg),transparent 40%)}
+.hero-in{position:relative;z-index:2;padding:96px 0 84px}
+.hero h1{font-size:clamp(2.9rem,9vw,6.2rem);font-weight:700}
+.hero h1 .out{color:transparent;-webkit-text-stroke:2px var(--ink)}
+.hero h1 .acc{color:var(--accent)}
+.hero p.sub{font-size:clamp(1.05rem,2.4vw,1.3rem);color:#d6dde4;max-width:52ch;margin:22px 0 8px}
+.hero .zone{color:var(--muted);margin:0 0 32px;font-weight:600}
+.cta-row{display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;padding:15px 24px;border-radius:999px;min-height:52px;font-size:1rem;border:1px solid transparent}
+.btn-wa{background:var(--wa);color:#07240f}
+.btn-ghost{border-color:#4a5561;color:var(--ink);background:rgba(20,24,28,.55)}
+.btn:hover{filter:brightness(1.08)}
+.hero-tags{display:flex;gap:10px;flex-wrap:wrap;margin-top:36px}
+.hero-tags span{border:1px solid var(--line);background:rgba(20,24,28,.7);padding:8px 14px;border-radius:999px;font-size:.88rem;font-weight:600;color:#d6dde4}
+.hazard{height:10px;background:repeating-linear-gradient(-45deg,var(--accent2) 0 18px,#14181c 18px 36px)}
+
+/* services */
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+@media(max-width:860px){.grid3{grid-template-columns:1fr}}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.card img{width:100%;height:210px;object-fit:cover}
+.card .pad{padding:24px}
+.card h3{font-size:1.45rem;margin-bottom:10px}
+.card p{color:var(--muted);margin:0}
+.card .num{font-family:Oswald,sans-serif;color:var(--accent);font-size:.95rem;letter-spacing:.2em;margin-bottom:8px}
+
+/* works */
+.works{background:var(--panel);border-block:1px solid var(--line)}
+.work{display:flex;flex-direction:column;background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;text-decoration:none}
+.work:hover{border-color:var(--accent)}
+.work img{width:100%;height:230px;object-fit:cover}
+.work .pad{display:flex;flex-direction:column;gap:10px;padding:22px;flex:1}
+.work .tag{align-self:flex-start;background:rgba(255,106,0,.14);color:var(--accent2);font-weight:700;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;padding:6px 12px;border-radius:999px}
+.work h3{font-size:1.7rem}
+.work p{color:var(--muted);margin:0;flex:1}
+.work .go{font-weight:700;color:var(--accent2)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media(max-width:760px){.grid2{grid-template-columns:1fr}}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;counter-reset:step}
+@media(max-width:860px){.steps{grid-template-columns:1fr}}
+.step{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:28px}
+.step::before{counter-increment:step;content:"0" counter(step);font-family:Oswald,sans-serif;font-size:2.6rem;font-weight:700;color:transparent;-webkit-text-stroke:1.5px var(--accent);display:block;margin-bottom:14px}
+.step h3{font-size:1.3rem;margin-bottom:8px}
+.step p{color:var(--muted);margin:0}
+
+/* contact */
+.contact{background:linear-gradient(135deg,#1c130b,#14181c 55%);border:1px solid var(--line);border-radius:26px;padding:clamp(28px,5vw,52px)}
+.contact h2{max-width:16ch}
+.contact-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:32px}
+@media(max-width:760px){.contact-grid{grid-template-columns:1fr}}
+.contact-item{background:rgba(11,13,15,.55);border:1px solid var(--line);border-radius:16px;padding:22px;text-decoration:none;display:block;min-height:44px}
+a.contact-item:hover{border-color:var(--accent)}
+.contact-item .label{color:var(--muted);font-size:.82rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;margin-bottom:6px}
+.contact-item .value{font-family:Oswald,sans-serif;font-size:1.55rem;font-weight:600;letter-spacing:.03em}
+.contact-item .note{color:var(--muted);font-size:.92rem;margin-top:4px}
+footer{padding:36px 0 12px;color:var(--muted);font-size:.94rem}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{color:var(--ink);font-weight:600;padding:8px 4px;display:inline-block;min-height:36px}
+
+/* floating whatsapp */
+.fab{position:fixed;right:18px;z-index:30;display:inline-flex;align-items:center;gap:10px;background:var(--wa);color:#07240f;
+  font-weight:800;text-decoration:none;padding:15px 22px;border-radius:999px;box-shadow:0 12px 32px rgba(0,0,0,.5);min-height:54px;
+  bottom:calc(18px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+.fab svg{width:24px;height:24px;flex:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#inicio">Hangar<span>.</span><small>Estética automotriz</small></a>
+    <nav class="nav-links" aria-label="Secciones">
+      <a href="#servicios">Servicios</a>
+      <a href="#trabajos">Trabajos</a>
+      <a href="#presupuesto">Presupuesto</a>
+      <a href="#contacto">Contacto</a>
+      <a class="nav-cta" href="https://wa.me/59898882254?text=Hola%20Hangar%2C%20quiero%20pedir%20un%20presupuesto.%20Te%20env%C3%ADo%20fotos%20del%20da%C3%B1o." target="_blank" rel="noopener">WhatsApp</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="inicio">
+  <img class="bg" src="assets/hero.jpg" alt="Auto blanco terminado y brillante con llantas negras, trabajo real de Hangar publicado en su Instagram">
+  <div class="wrap hero-in">
+    <p class="eyebrow">Hangar Chapa y Pintura · Rivera, Uruguay</p>
+    <h1>Tu auto,<br><span class="out">como</span> <span class="acc">nuevo</span></h1>
+    <p class="sub">Chapa y pintura completa, retoques en general y trabajos en autos y motos. Del golpe a la entrega, con terminación de taller premium.</p>
+    <p class="zone">Rivera · zona Rivera–Livramento</p>
+    <div class="cta-row">
+      <a class="btn btn-wa" href="https://wa.me/59898882254?text=Hola%20Hangar%2C%20quiero%20pedir%20un%20presupuesto.%20Te%20env%C3%ADo%20fotos%20del%20da%C3%B1o." target="_blank" rel="noopener">Pedir presupuesto por WhatsApp</a>
+      <a class="btn btn-ghost" href="https://www.instagram.com/hangar_talleres/" target="_blank" rel="noopener">Ver trabajos en Instagram</a>
+    </div>
+    <div class="hero-tags">
+      <span>Chapa y pintura completa</span>
+      <span>Retoques en general</span>
+      <span>Autos y motos</span>
+    </div>
+  </div>
+</section>
+<div class="hazard" aria-hidden="true"></div>
+
+<section id="servicios">
+  <div class="wrap">
+    <p class="eyebrow">Servicios</p>
+    <h2>Lo que hacemos en el hangar</h2>
+    <p class="lead">Reparación y pintura integral o el retoque justo que tu vehículo necesita. Contanos qué le pasó y te orientamos con el presupuesto.</p>
+    <div class="grid3">
+      <article class="card">
+        <img src="assets/guardabarros.jpg" alt="Guardabarros azul recién pintado con terminación espejo, trabajo de Hangar" loading="lazy">
+        <div class="pad">
+          <p class="num">01</p>
+          <h3>Chapa y pintura completa</h3>
+          <p>Reparación integral de carrocería y pintura completa del vehículo, pieza por pieza, hasta dejarlo parejo y brillante.</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="assets/chevrolet-cruze.jpg" alt="Frente de un Chevrolet Cruze recuperado y pintado en Hangar" loading="lazy">
+        <div class="pad">
+          <p class="num">02</p>
+          <h3>Retoques en general</h3>
+          <p>Golpes, rayones y detalles de pintura: retoques puntuales para recuperar la estética sin pintar de más.</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="assets/kawasaki-ninja.jpg" alt="Kawasaki Ninja verde con llantas pintadas en Hangar" loading="lazy">
+        <div class="pad">
+          <p class="num">03</p>
+          <h3>Autos y motos</h3>
+          <p>Trabajamos tanto en autos como en motos: tanques, carenados y piezas con la misma dedicación en la terminación.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="works" id="trabajos">
+  <div class="wrap">
+    <p class="eyebrow">Trabajos recientes</p>
+    <h2>Del taller, directo a Instagram</h2>
+    <p class="lead">Fotos reales de trabajos del taller, publicadas en <strong>@hangar_talleres</strong>. Tocá cada una para ver el proceso completo y el antes y después en Instagram.</p>
+    <div class="grid3">
+      <a class="work" href="https://www.instagram.com/p/DQVQLW6Dpms/" target="_blank" rel="noopener">
+        <img src="assets/volkswagen-vento.jpg" alt="Volkswagen Vento rojo con terminación brillante de noche" loading="lazy">
+        <div class="pad">
+          <span class="tag">Terminación y detalles</span>
+          <h3>Volkswagen Vento</h3>
+          <p>Detalles que hacen la diferencia: pintura roja con brillo espejo.</p>
+          <span class="go">Ver publicación →</span>
+        </div>
+      </a>
+      <a class="work" href="https://www.instagram.com/p/DX5ey4Sjo08/" target="_blank" rel="noopener">
+        <img src="assets/fiat-toro.jpg" alt="Parrilla de Fiat Toro en negro piano tras el cromo delete" loading="lazy" style="object-position:70% 50%">
+        <div class="pad">
+          <span class="tag">Cromo delete · Black piano</span>
+          <h3>Fiat Toro</h3>
+          <p>Cromo delete y llantas black piano para un frente más agresivo.</p>
+          <span class="go">Ver publicación →</span>
+        </div>
+      </a>
+      <a class="work" href="https://www.instagram.com/p/DTL4YGXDnbu/" target="_blank" rel="noopener">
+        <img src="assets/mitsubishi-lancer.jpg" alt="Spoiler pintado y colocado en un Mitsubishi Lancer celeste" loading="lazy">
+        <div class="pad">
+          <span class="tag">Pintura y colocación</span>
+          <h3>Mitsubishi Lancer</h3>
+          <p>Pintura y colocación de spoiler, a tono con la carrocería.</p>
+          <span class="go">Ver publicación →</span>
+        </div>
+      </a>
+      <a class="work" href="https://www.instagram.com/p/DMBfLwhu2md/" target="_blank" rel="noopener">
+        <img src="assets/fiat-strada.jpg" alt="Tapa trasera roja de Fiat Strada Freedom reparada y pintada" loading="lazy">
+        <div class="pad">
+          <span class="tag">Chapa y pintura</span>
+          <h3>Fiat Strada</h3>
+          <p>Chapa y pintura en tapa trasera, terminación como de fábrica.</p>
+          <span class="go">Ver publicación →</span>
+        </div>
+      </a>
+      <a class="work" href="https://www.instagram.com/p/C5AAWDTLP7f/" target="_blank" rel="noopener">
+        <img src="assets/chevrolet-prisma.jpg" alt="Chevrolet Prisma gris con pintura completa recién terminada" loading="lazy">
+        <div class="pad">
+          <span class="tag">Pintura completa</span>
+          <h3>Chevrolet Prisma</h3>
+          <p>Pintura completa dejando el Prisma igual a nuevo.</p>
+          <span class="go">Ver publicación →</span>
+        </div>
+      </a>
+      <a class="work" href="https://www.instagram.com/p/DbtssuXnOxT/" target="_blank" rel="noopener">
+        <img src="assets/fiat-titano.jpg" alt="Paragolpe delantero de Fiat Titano antes de su recuperación y pintura" loading="lazy">
+        <div class="pad">
+          <span class="tag">Recuperación de paragolpe</span>
+          <h3>Fiat Titano</h3>
+          <p>Recuperación y pintura del paragolpe delantero. Mirá el antes y después en la publicación.</p>
+          <span class="go">Ver publicación →</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="presupuesto">
+  <div class="wrap">
+    <p class="eyebrow">Presupuesto por WhatsApp</p>
+    <h2>Así de simple</h2>
+    <p class="lead">No hace falta venir primero al taller: con fotos del daño ya podemos empezar a evaluar tu caso.</p>
+    <div class="steps">
+      <div class="step">
+        <h3>Sacá fotos del daño</h3>
+        <p>Una foto general del vehículo y primeros planos de cada golpe, rayón o pieza a pintar, con buena luz.</p>
+      </div>
+      <div class="step">
+        <h3>Enviálas por WhatsApp</h3>
+        <p>Mandálas al <strong>098 882 254</strong> contando qué vehículo es y qué querés reparar o pintar.</p>
+      </div>
+      <div class="step">
+        <h3>Recibí tu presupuesto</h3>
+        <p>Te respondemos con la evaluación y coordinamos los próximos pasos para ingresar el vehículo.</p>
+      </div>
+    </div>
+    <div class="cta-row" style="margin-top:32px">
+      <a class="btn btn-wa" href="https://wa.me/59898882254?text=Hola%20Hangar%2C%20quiero%20pedir%20un%20presupuesto.%20Te%20env%C3%ADo%20fotos%20del%20da%C3%B1o." target="_blank" rel="noopener">Enviar fotos por WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<section id="contacto" style="padding-top:0">
+  <div class="wrap">
+    <div class="contact">
+      <p class="eyebrow">Contacto</p>
+      <h2>Hablemos de tu vehículo</h2>
+      <p class="lead" style="margin-bottom:0">Estamos en <strong>Ciriaco Méndez 477, Rivera, Departamento de Rivera, Uruguay</strong>, en la zona Rivera–Livramento. Escribinos o llamanos y contanos qué necesita tu auto o tu moto.</p>
+      <div class="cta-row" style="margin-top:24px">
+        <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Ciriaco+M%C3%A9ndez+477%2C+Rivera%2C+Departamento+de+Rivera%2C+Uruguay" target="_blank" rel="noopener">Cómo llegar →</a>
+      </div>
+      <div class="contact-grid">
+        <a class="contact-item" href="https://wa.me/59898882254?text=Hola%20Hangar%2C%20quiero%20pedir%20un%20presupuesto.%20Te%20env%C3%ADo%20fotos%20del%20da%C3%B1o." target="_blank" rel="noopener">
+          <div class="label">WhatsApp · Uruguay</div>
+          <div class="value">098 882 254</div>
+          <div class="note">Tocá para escribirnos y enviar fotos del daño.</div>
+        </a>
+        <div class="contact-item">
+          <div class="label">Teléfono · Brasil</div>
+          <div class="value">+55 98121-8651</div>
+          <div class="note">Número publicado en nuestro perfil de Instagram.</div>
+        </div>
+        <a class="contact-item" href="https://www.instagram.com/hangar_talleres/" target="_blank" rel="noopener">
+          <div class="label">Instagram</div>
+          <div class="value">@hangar_talleres</div>
+          <div class="note">Trabajos, procesos y resultados del taller.</div>
+        </a>
+        <a class="contact-item" href="https://www.facebook.com/profile.php?id=100063709293426" target="_blank" rel="noopener">
+          <div class="label">Facebook</div>
+          <div class="value">Hangar Estética Automotriz</div>
+          <div class="note">Seguinos también en Facebook.</div>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>Hangar Chapa y Pintura — Ciriaco Méndez 477, Rivera, Departamento de Rivera, Uruguay</span>
+    <span>
+      <a href="https://www.instagram.com/hangar_talleres/" target="_blank" rel="noopener">Instagram</a> ·
+      <a href="https://www.facebook.com/profile.php?id=100063709293426" target="_blank" rel="noopener">Facebook</a> ·
+      <a href="https://wa.me/59898882254" target="_blank" rel="noopener">WhatsApp 098 882 254</a>
+    </span>
+  </div>
+</footer>
+
+<a class="fab" href="https://wa.me/59898882254?text=Hola%20Hangar%2C%20quiero%20pedir%20un%20presupuesto.%20Te%20env%C3%ADo%20fotos%20del%20da%C3%B1o." target="_blank" rel="noopener" aria-label="Pedir presupuesto por WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.48-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.11 3.22 5.1 4.51.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35M12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88a9.83 9.83 0 0 1 6.99 2.9 9.83 9.83 0 0 1 2.9 7c0 5.45-4.45 9.87-9.9 9.87m8.42-18.3A11.82 11.82 0 0 0 12.04 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.9 11.9 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.16-3.48-8.41"/></svg>
+  Presupuesto
+</a>
+
+</body>
+</html>
